@@ -1,6 +1,9 @@
 # Project 18 – Cosine-Similarity Movie Recommender
 
-A Streamlit web application demonstrating user-based collaborative filtering with mean-centred cosine similarity.
+## 🌐 Live Demo
+[Click here to use CineMatch](https://cinematch-project-gn36c20qbdunu5appatdprt.streamlit.app/)
+
+A Streamlit web application demonstrating user-based collaborative filtering with mean-centred cosine similarity.A Streamlit web application demonstrating user-based collaborative filtering with mean-centred cosine similarity.
 
 ## Features
 - Built-in starter data so the app runs immediately: 2,000 films across 22 genres and 700 viewers with 56,907 real ratings, taken from the open MovieTweetings dataset (see *Starter data*).
